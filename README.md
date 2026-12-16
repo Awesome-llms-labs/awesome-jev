@@ -325,7 +325,6 @@ Jev itself is closed and hosted-only, but the tooling around it went open within
 
 ### Technical deep dives & coding guides
 - [A Coding Guide to TypeSafe AI Jev — MarkTechPost](https://www.marktechpost.com/2026/09/23/a-coding-guide-to-typesafe-ai-jev/)
-- [A Coding Guide to TypeSafe AI Jev — Bytecore News](https://bytecorenews.com/a-coding-guide-to-typesafe-ai-jev-typed-decisions-calibrated-confidence-and-speculative-fan-out-with-a-system-one-model/)
 - [Jev and System One models: typed decisions — Noze](https://www.noze.it/en/insights/jev-system-one-typed-decisions/)
 - [What Is Jev? Inside TypeSafe's Decision-Only AI Model and Its Developer Use Cases — Firecrawl](https://www.firecrawl.dev/blog/what-is-jev)
 - [What Is Jev? TypeSafe AI's New "Decision Model" Explained — Codecaf](https://codecaf.com/what-is-jev-typesafe-ais-new-decision-model-explained/)
@@ -351,7 +350,6 @@ Jev itself is closed and hosted-only, but the tooling around it went open within
 
 ### Domain playbooks
 - [Jev for GTM: What a $0.04 Decision Model Does to Your Sales Stack — MarketBetter](https://marketbetter.ai/blog/jev-for-gtm-decision-model-playbook/)
-- [Jev by TypeSafe AI: System One Model Guide for Startups — SaaSCity](https://saascity.io/blog/system-one-models-jev-typesafe-ai-2026)
 - [Jev System Model vs LLM for Developers — Injoys](https://injoys.com/en/articles/jev-system-one-model-llm-comparison)
 - [Is Jev Open Source? What Builders Need (2026) — Julian Goldie](https://juliangoldieaiautomation.com/blog/is-jev-open-source/)
 
