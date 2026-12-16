@@ -13,6 +13,9 @@ exclude = [
   "https://www.npmjs.com",
   # real page, but Product Hunt 403s automated checks
   "https://www.producthunt.com/products/made-with-jev",
+  # real articles, but these sites 403 automated checks; live for humans
+  "https://www.karmactive.com",
+  "https://www.hpcwire.com",
 ]
 
 max_retries = 3
