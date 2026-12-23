@@ -22,7 +22,7 @@ Jev launched September 15, 2026 — this list moves fast. Contributions welcome:
 
 ## Pull requests
 
-- CI runs a link check (lychee) on every README/docs change — make sure your links resolve.
+- CI runs a link check (lychee) on the links your PR adds or changes — make sure your links resolve.
 - Keep the tone factual. Company claims get attributed ("TypeSafe reports…"); independent checks get labeled as such.
 
 ## Reporting an issue
